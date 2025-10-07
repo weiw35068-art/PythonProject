@@ -1,0 +1,18 @@
+{
+  "model": "KNN",
+  "best_params": {
+    "clf__n_neighbors": 9,
+    "clf__p": 2,
+    "clf__weights": "uniform"
+  },
+  "cv_f1_macro": 0.7714138111990249,
+  "train_time_s": 14.135233402252197,
+  "test": {
+    "test_accuracy": 0.8407345986118788,
+    "test_f1_macro": 0.7695657212469222,
+    "roc_auc": 0.8780667374664427,
+    "avg_precision": 0.6867035122863512,
+    "predict_time_s": 1.8954689502716064,
+    "classification_report": "              precision    recall  f1-score   support\n\n       <=50K     0.8817    0.9142    0.8976     12435\n        >50K     0.6850    0.6032    0.6415      3846\n\n    accuracy                         0.8407     16281\n   macro avg     0.7833    0.7587    0.7696     16281\nweighted avg     0.8352    0.8407    0.8371     16281\n"
+  }
+}

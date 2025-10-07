@@ -1,0 +1,17 @@
+{
+  "model": "SVM",
+  "best_params": {
+    "clf__C": 2,
+    "clf__gamma": 0.1
+  },
+  "cv_f1_macro": 0.7896394305086644,
+  "train_time_s": 657.3434543609619,
+  "test": {
+    "test_accuracy": 0.8585467723112831,
+    "test_f1_macro": 0.7888028598107231,
+    "roc_auc": 0.8932423432844029,
+    "avg_precision": 0.7615140433439267,
+    "predict_time_s": 5.314197063446045,
+    "classification_report": "              precision    recall  f1-score   support\n\n       <=50K     0.8837    0.9382    0.9102     12435\n        >50K     0.7506    0.6009    0.6674      3846\n\n    accuracy                         0.8585     16281\n   macro avg     0.8171    0.7696    0.7888     16281\nweighted avg     0.8523    0.8585    0.8528     16281\n"
+  }
+}
